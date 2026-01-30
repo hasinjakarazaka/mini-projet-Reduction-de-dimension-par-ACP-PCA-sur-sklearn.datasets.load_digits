@@ -1,0 +1,6 @@
+numpy
+matplotlib
+# Optionnel (ajoutez si utilisé):
+# scikit-learn
+# pandas
+# scipy
